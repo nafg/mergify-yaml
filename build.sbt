@@ -73,7 +73,7 @@ lazy val writer =
         scalaBinaryVersion.value match {
           case "3" =>
             Seq(
-              "com.softwaremill.magnolia1_3" %% "magnolia" % "1.3.24"
+              "com.softwaremill.magnolia1_3" %% "magnolia" % "1.4.0"
             )
           case _ =>
             Seq(
