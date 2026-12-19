@@ -86,7 +86,7 @@ lazy val writer =
         "io.circe"      %% "circe-yaml"           % "1.15.0",
         "io.circe"      %% "circe-generic-extras" % "0.14.5-RC1",
         "com.lihaoyi"   %% "requests"             % "0.9.3" % Test,
-        "org.scalameta" %% "munit"                % "1.3.6" % Test
+        "org.scalameta" %% "munit"                % "1.3.7" % Test
       )
     )
 
@@ -108,7 +108,7 @@ lazy val plugin =
         }
       },
       addSbtPlugin("com.github.sbt" % "sbt-github-actions" % "0.32.2"),
-      libraryDependencies += "org.scalameta" %% "munit" % "1.3.6" % Test,
+      libraryDependencies += "org.scalameta" %% "munit" % "1.3.7" % Test,
       scriptedLaunchOpts += s"-Dplugin.version=${version.value}",
       scriptedBufferLog := false,
       // A test build resolves this plugin's dependencies on this build's other projects too
