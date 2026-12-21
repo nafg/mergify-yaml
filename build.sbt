@@ -107,7 +107,7 @@ lazy val plugin =
           case "3"    => sbtVersion.value
         }
       },
-      addSbtPlugin("com.github.sbt" % "sbt-github-actions" % "0.32.2"),
+      addSbtPlugin("com.github.sbt" % "sbt-github-actions" % "0.33.0"),
       libraryDependencies += "org.scalameta" %% "munit" % "1.3.7" % Test,
       scriptedLaunchOpts += s"-Dplugin.version=${version.value}",
       scriptedBufferLog := false,
